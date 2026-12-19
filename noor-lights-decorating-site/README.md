@@ -1,12 +1,11 @@
 # Noor Lights & Decorating Website
 
-Mobile-friendly one-page website for Noor Lights & Decorating in Islamabad.
+Mobile-first landing page for Facebook Ads traffic.
 
-- Short four-field enquiry form: name, phone, optional event date, location.
-- WhatsApp Business handoff with a pre-filled message.
-- Pakistan mobile number validation and accessible field feedback.
-- Meta Pixel PageView, Lead (validated website inquiry handoff), and custom WhatsAppStart events.
+- Form appears before the photo gallery on mobile.
+- Gallery uses the three supplied project photos in compressed WebP format.
+- WhatsApp enquiry handoff uses the confirmed WhatsApp Business number.
+- Meta Pixel PageView, Lead and WhatsAppStart events.
+- Lead means a valid website form submission handed off to WhatsApp. The site cannot verify the user pressed Send inside WhatsApp.
 
-Tracking note: the site cannot verify that a visitor pressed Send inside WhatsApp. Lead means a valid website inquiry handoff; it does not confirm a sent message, a qualified lead, or a booking.
-
-Static HTML, CSS, and JavaScript.
+Static HTML, CSS and JavaScript. Root directory for Vercel is this website folder.
