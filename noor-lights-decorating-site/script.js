@@ -11,7 +11,6 @@
   const fields = {
     name: document.getElementById('customer-name'),
     phone: document.getElementById('customer-phone'),
-    service: document.getElementById('service-type'),
     date: dateInput,
     location: document.getElementById('event-location')
   };
@@ -47,7 +46,6 @@
       name: fields.name.value.trim(),
       phoneEntered: fields.phone.value.trim(),
       phone: normalizePakistanMobile(fields.phone.value),
-      service: fields.service.value,
       date: fields.date.value,
       location: fields.location.value.trim()
     };
@@ -60,10 +58,6 @@
     }
     if (!/^923\d{9}$/.test(data.phone)) {
       setError('phone', 'Pakistan ka valid mobile number likhein, jaise 0300 1234567.');
-      valid = false;
-    }
-    if (!data.service) {
-      setError('service', 'Apni required service select karein.');
       valid = false;
     }
     if (data.date && data.date < todayLocal()) {
@@ -79,11 +73,10 @@
 
   function makeWhatsAppMessage(data) {
     return [
-      'Assalam-o-Alaikum Noor Lights & Decorating, mujhe apne event ki lighting/decoration ka rate maloom karna hai.',
+      'Assalam-o-Alaikum Noor Lights & Decorating, mujhe apne event ke liye decoration, lighting ya event management ki maloomat aur quotation chahiye.',
       '',
       'Naam: ' + data.name,
       'Phone: ' + data.phoneEntered,
-      'Required service: ' + data.service,
       'Event date: ' + (data.date || 'Abhi final nahi'),
       'Event location: ' + data.location,
       '',
